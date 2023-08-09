@@ -15,7 +15,6 @@
 
 ### Note
 #  **API dùng để lấy otp đăng ký ứng dụng (dành cho user)**
-## BaseUrl: https://appserviceccc.azurewebsites.net/api
 ### Url:  /sent-otp
 ### Parameters:
 * email: string | required | validator : isEmail
@@ -29,7 +28,6 @@ otp: otp
 }
 
 #  **API dùng để đăng ký ứng dụng (dành cho user)**
-## BaseUrl: https://appserviceccc.azurewebsites.net/api
 ### Url:  /signup
 ### Parameters:
 * userName: string | required | : minLength:6
