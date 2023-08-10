@@ -1,10 +1,10 @@
 #  **API dùng để lấy danh sách StreamProvider (dành cho user)**
 ## BaseUrl: https://appserviceccc.azurewebsites.net/api
-### Url:  /provider/get
+### Url:  /provider/create
+### Parameters:
 
-### Success response : Status: 200
 
-   {
+{
     
 }
 
