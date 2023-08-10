@@ -1,7 +1,7 @@
-# API dùng để đăng nhập vào ứng dụng (dành cho user)
+# API dùng để đăng ký tài khoản (dành cho user)
 ## BaseUrl: https://appserviceccc.azurewebsites.net/api
 ### Url:  /signup
-### Parameters:
+### Request:
 * email: string | required | : minLength:6
 * password: string | required | : minLength:6
 * passwordConfirm: string | required | : minLength:6
