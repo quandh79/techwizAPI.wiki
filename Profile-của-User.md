@@ -1,7 +1,7 @@
 #  **API dùng để xem profile của user (dành cho user)**
 ## BaseUrl: https://appserviceccc.azurewebsites.net/api
 ### Url:  /userProfile/getUserProfile
-## ## request: userId
+## ## request: BearerToken: token
 ### Success response : Status: 200
 
    {
