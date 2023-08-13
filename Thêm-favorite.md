@@ -15,4 +15,3 @@
 {
     "status": "error"
 }
-*note : chạy hàm lần 1 sẽ thêm favorite, chạy lần 2 truyền vào productId giống lần 1 sẽ xóa productId khỏi favorite
